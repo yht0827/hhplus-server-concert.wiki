@@ -10,6 +10,11 @@
 <img width="955" alt="mileStone" src="https://github.com/user-attachments/assets/c7f2c859-b3c7-4aab-9e18-2e62960378e5" />
 
 ## 2. ✅ 시나리오 분석
+### 2-1. 🧠 BrainStorming
+<img width="655" alt="brainStorm" src="https://github.com/user-attachments/assets/3d8d426b-b350-4533-ae97-8c82563ab2bf" />
+
+
+
 
 
 ## 3. 🗒️ 시퀀스 다이어그램
