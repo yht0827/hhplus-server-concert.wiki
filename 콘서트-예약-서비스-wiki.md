@@ -9,7 +9,7 @@
 ## 1. 🚀 [Mile Stone](https://docs.google.com/spreadsheets/d/1jJZc_YVqJ1SafWfYOIfcWVGnFf4oVXORlktkBkntyF0/edit?usp=sharing)
 <img width="755" alt="mileStone" src="https://github.com/user-attachments/assets/c7f2c859-b3c7-4aab-9e18-2e62960378e5" />
 
-## 2. 🧠 BrainStorming
+## 2. 🧠 [BrainStorming](https://miro.com/welcomeonboard/UmFURnZ3YXNZSzZTQ0lET1U0VmdQT0RJY3kybUZINFBSV0I2RzdPeHRoZisrQnZWTHk3K0NQZFd2TlNaR1lpVE9lSmpKMmlmRXQ1Uy9FSStGUm11aU03N0RKNmliZGVZUzQ0cnFxTDZCMVZKRXRtb0FTWUtJcVlEYVY1bEl5QmwhZQ==?share_link_id=616527610231)
 <img width="755" alt="brainStorm" src="https://github.com/user-attachments/assets/3d8d426b-b350-4533-ae97-8c82563ab2bf" />
 
 
