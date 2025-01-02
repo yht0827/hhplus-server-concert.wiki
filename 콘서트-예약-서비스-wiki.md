@@ -38,7 +38,8 @@
 ## 4. ✏️ 플로우 차트
 ![conert-flow-chart drawio](https://github.com/user-attachments/assets/146baf99-ed03-4c25-b5ef-9b5dc8fd91a0)
 
-## 5. ☁️ ERD 설계
+## 5. ☁️ [ERD 설계](https://dbdiagram.io/d/6768295bfc29fb2b3b183994)
+![concert_erd](https://github.com/user-attachments/assets/542ca399-8f46-438e-b14d-4613ec71ceda)
 
 
 ## 6. 📝 [API 명세](https://www.postman.com/yht0827/my-workspace/documentation/bihl1q4/)
