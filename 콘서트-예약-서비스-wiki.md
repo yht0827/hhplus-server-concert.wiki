@@ -15,8 +15,7 @@
 ## 3. 🗒️ 시퀀스 다이어그램
 
 #### `유저 대기열 토큰 발급 API`
-![concert token drawio](https://github.com/user-attachments/assets/ee38cf26-0ef2-4423-9c23-c6b088a43bf1)
-
+![concert token drawio](https://github.com/user-attachments/assets/6d0cfdab-1117-4034-a858-64ea6561960d)
 
 #### `예약 가능 날짜 및 좌석 조회 API`
 ![seat_search drawio](https://github.com/user-attachments/assets/7efac3d2-e999-45eb-abfe-28e4f9fa56c1)
