@@ -27,7 +27,9 @@
 
 #### `잔액 충전 API`
 
+
 #### `잔액 조회 API`
+![balanceInfo](https://github.com/user-attachments/assets/d4ae3ad9-6634-41e9-9002-30acbbf771df)
 
 
 #### `결제 API`
