@@ -19,6 +19,7 @@
 
 #### `예약 가능 날짜 목록 조회 API`
 
+
 #### `예약 가능 좌석 조회 API`
 ![seat_search drawio](https://github.com/user-attachments/assets/7efac3d2-e999-45eb-abfe-28e4f9fa56c1)
 
@@ -26,6 +27,7 @@
 ![seat_5min drawio](https://github.com/user-attachments/assets/2aa5cb01-74f9-4b1d-8b4c-7628f46b8679)
 
 #### `잔액 충전 API`
+![charge](https://github.com/user-attachments/assets/b9d5f653-0659-484d-90dd-34df3955bec5)
 
 
 #### `잔액 조회 API`
