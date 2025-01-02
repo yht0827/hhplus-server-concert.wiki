@@ -29,13 +29,13 @@
 #### `잔액 충전 API`
 ![charge](https://github.com/user-attachments/assets/b9d5f653-0659-484d-90dd-34df3955bec5)
 
-
 #### `잔액 조회 API`
 ![balanceInfo](https://github.com/user-attachments/assets/d4ae3ad9-6634-41e9-9002-30acbbf771df)
 
-
 #### `결제 API`
+![concert_payment](https://github.com/user-attachments/assets/c33420c1-dee3-4ab2-9b88-e9c752119eaa)
 
+#### `결제 내역 조회 API`
 
 
 ## 4. ✏️ 플로우 차트
