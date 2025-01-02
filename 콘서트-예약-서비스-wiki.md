@@ -33,6 +33,7 @@
 ![concert_payment](https://github.com/user-attachments/assets/c33420c1-dee3-4ab2-9b88-e9c752119eaa)
 
 #### `결제 내역 조회 API`
+![payment_history](https://github.com/user-attachments/assets/331f6d0e-31cf-44df-a084-59be4080505f)
 
 
 ## 4. ✏️ 플로우 차트
