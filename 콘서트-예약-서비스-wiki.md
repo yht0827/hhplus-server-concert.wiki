@@ -36,10 +36,8 @@
 #### `결제 내역 조회 API`
 ![payment_history](https://github.com/user-attachments/assets/331f6d0e-31cf-44df-a084-59be4080505f)
 
-
 ## 4. ✏️ 플로우 차트
 ![conert-flow-chart drawio](https://github.com/user-attachments/assets/146baf99-ed03-4c25-b5ef-9b5dc8fd91a0)
-
 
 ## 5. ☁️ ERD 설계
 
