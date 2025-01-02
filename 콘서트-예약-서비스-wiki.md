@@ -12,11 +12,18 @@
 ## 2. 🧠 [BrainStorming](https://miro.com/welcomeonboard/UmFURnZ3YXNZSzZTQ0lET1U0VmdQT0RJY3kybUZINFBSV0I2RzdPeHRoZisrQnZWTHk3K0NQZFd2TlNaR1lpVE9lSmpKMmlmRXQ1Uy9FSStGUm11aU03N0RKNmliZGVZUzQ0cnFxTDZCMVZKRXRtb0FTWUtJcVlEYVY1bEl5QmwhZQ==?share_link_id=616527610231)
 <img width="755" alt="brainStorm" src="https://github.com/user-attachments/assets/3d8d426b-b350-4533-ae97-8c82563ab2bf" />
 
-
-
-
-
 ## 3. 🗒️ 시퀀스 다이어그램
+
+#### `유저 대기열 토큰 발급 API`
+![concert token](https://github.com/user-attachments/assets/19cd542b-29e5-4888-9f9a-ab93650dd29b)
+
+#### `예약 가능 날짜 / 좌석 API`
+
+#### `좌석 예약 요청 API`
+
+#### `잔액 충전 / 조회 API`
+
+#### `결제 API`
 
 
 ## 4. ✏️ 플로우 차트
