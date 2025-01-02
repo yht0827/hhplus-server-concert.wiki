@@ -37,7 +37,7 @@
 
 
 ## 4. ✏️ 플로우 차트
-![conert-flow-chart drawio](https://github.com/user-attachments/assets/3909ef28-d26c-4351-92c8-c7b614c99b51)
+![conert-flow-chart drawio](https://github.com/user-attachments/assets/146baf99-ed03-4c25-b5ef-9b5dc8fd91a0)
 
 
 ## 5. ☁️ ERD 설계
