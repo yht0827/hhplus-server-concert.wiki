@@ -41,6 +41,6 @@
 ## 5. ☁️ ERD 설계
 
 
-## 6. 📝 [API 명세](https://web.postman.co/workspace/2e65e55d-2b36-42f5-8ef0-cd2e2d1ead19/collection/40642725-df73622f-92a5-457f-a133-e0c0e85f026a)
+## 6. 📝 [API 명세](https://www.postman.com/yht0827/my-workspace/documentation/bihl1q4/)
 
 
