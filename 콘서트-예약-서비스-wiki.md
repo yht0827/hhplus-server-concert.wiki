@@ -18,6 +18,7 @@
 ![concert token](https://github.com/user-attachments/assets/19cd542b-29e5-4888-9f9a-ab93650dd29b)
 
 #### `예약 가능 날짜 / 좌석 API`
+![seat_search drawio](https://github.com/user-attachments/assets/fa26b9cc-73c1-44ea-949f-ba1eba7323a5)
 
 
 #### `좌석 예약 요청 API`
